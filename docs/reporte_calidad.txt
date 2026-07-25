@@ -1,0 +1,18 @@
+==============================================================
+REPORTE DE CALIDAD DE DATOS - Ventas Retail Peru
+==============================================================
+Filas recibidas: 16,090
+
+[1] Duplicados exactos eliminados: 234
+[2] Nulos en campos criticos: 0 | Vendedor vacio imputado a 'Sin asignar': 160
+[3] Precios no positivos corregidos (valor absoluto): 8 | Cantidades invalidas eliminadas: 0
+[4] Inconsistencias Region-Ciudad normalizadas: 0
+[5] Fechas fuera del rango 2024-01 a 2026-06: 0
+[6] Campos derivados calculados: VentaBruta, MontoDescuento, VentaNeta, CostoTotal, Margen
+
+Filas finales: 15,856  (descartadas: 234)
+Periodo: 2024-01-01 a 2026-06-30
+Venta neta total: S/ 22,108,374.85
+Margen total:    S/ 5,942,444.90  (26.9%)
+
+RESULTADO: dataset apto para consumo en Power BI -> data/ventas_retail_peru.csv

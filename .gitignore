@@ -1,0 +1,12 @@
+# Temporales de Power BI
+*.pbix.tmp
+~$*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# SO
+Thumbs.db
+.DS_Store
