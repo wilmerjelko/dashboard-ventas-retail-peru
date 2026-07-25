@@ -1,0 +1,20 @@
+{
+  "name": "Retail Peru",
+  "dataColors": ["#1F4E79", "#2E86AB", "#F18F01", "#C73E1D", "#5FAD56", "#6A4C93", "#8D99AE", "#BC4B51"],
+  "background": "#FFFFFF",
+  "foreground": "#2B2B2B",
+  "tableAccent": "#1F4E79",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{ "fontSize": 12, "fontFamily": "Segoe UI Semibold", "color": { "solid": { "color": "#2B2B2B" } } }],
+        "background": [{ "color": { "solid": { "color": "#F8F9FA" } }, "transparency": 0 }],
+        "visualHeader": [{ "show": false }]
+      }
+    }
+  },
+  "textClasses": {
+    "title": { "fontSize": 20, "fontFace": "Segoe UI Semibold", "color": "#1F4E79" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI" }
+  }
+}
